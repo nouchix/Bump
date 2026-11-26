@@ -11,3 +11,4 @@ This backlog tracks technical debt, regulatory compliance, and post-MVP enhancem
 | **BUMP-03** | Payout Automation | **Automated Retroactive Payout Engine for Held Sales** | **P1** | Build automated queue/webhook listener in Supabase to backfill and disburse held sales when an unonboarded artist subsequently completes Stripe Connect Express setup (replaces manual weekly bank transfers). | ⏳ Ready |
 | **BUMP-04** | Security & Auth | **Dynamic OAuth Consent & Passkey Biometric Testing** | **P1** | Complete live testing of Supabase WebAuthn passkeys and third-party consent screens for partner integrations. | ⏳ Ready |
 | **BUMP-05** | Legal Protection | **Executed Written Clearances Archive (Max B & Producer Paperwork)** | **P0 (Blocker)** | Establish secure digital repository to store executed copyright clearance letters, producer split sheets, and sample releases to defend against sudden dispute restrictions from Stripe. | ⏳ Ready |
+
