@@ -90,7 +90,7 @@ export default function UploadPage() {
     <div className="max-w-2xl mx-auto py-8">
       <h1 className="text-3xl font-extrabold mb-2 text-white">Upload Your Music</h1>
       <p className="text-zinc-400 text-sm mb-6">
-        Direct upload to global CDN. You set your price and keep 100% of sales.
+        Direct upload to global CDN. You set your price and keep 100% of net sales (0% Bump platform fee; standard Stripe processing fees apply).
       </p>
 
       {errorMsg && (
@@ -169,7 +169,7 @@ export default function UploadPage() {
               className="w-full bg-zinc-950 border border-zinc-700 rounded-lg pl-8 pr-4 py-2.5 text-white focus:outline-none focus:border-amber-500"
             />
           </div>
-          <p className="text-xs text-zinc-500 mt-1">100% of this amount goes directly to you via Stripe.</p>
+          <p className="text-xs text-zinc-500 mt-1">0% Bump platform fee — 100% of net proceeds (less standard Stripe processing fees) go directly to you via Stripe.</p>
         </div>
 
         <button

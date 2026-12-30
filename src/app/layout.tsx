@@ -6,7 +6,7 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Bump — Your sound, your stage. (100% of music sales to artists)',
-  description: 'Stream independent music for free. Artists set their own price and keep 100% of every sale, paid directly via Stripe Connect.',
+  description: 'Stream independent music for free. Artists set their own price and keep 100% of net sales (0% Bump platform fee; standard Stripe processing fees apply), paid directly via Stripe Connect.',
   icons: {
     icon: '/assets/logo/favicon.svg',
   },

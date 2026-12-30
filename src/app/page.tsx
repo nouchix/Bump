@@ -160,7 +160,11 @@ export default function HomePage() {
           <div className="flex flex-col gap-3">
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">of every music sale goes to the artist.</h2>
             <p className="text-base text-ink-400 max-w-lg leading-relaxed">
-              No middleman commission. When fans buy your track on Bump, 100% of the funds land in your account.
+              No Bump platform commission (0% platform fee). When fans buy your track on Bump, 100% of net proceeds (less standard Stripe card processing fees) land directly in your connected Stripe account.{' '}
+              <Link href="/terms" className="underline underline-offset-4 hover:text-white">
+                See Terms
+              </Link>
+              .
             </p>
           </div>
         </div>
