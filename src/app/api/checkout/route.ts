@@ -36,7 +36,7 @@ export async function POST(req: NextRequest) {
             unit_amount: amountCents,
             product_data: {
               name: `Track: ${title}`,
-              description: '100% of proceeds go directly to the artist.',
+              description: '0% Bump platform fee — 100% of net proceeds (less standard Stripe processing fees) go directly to the artist.',
             },
           },
           quantity: 1,
